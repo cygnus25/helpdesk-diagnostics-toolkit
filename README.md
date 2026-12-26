@@ -2,7 +2,7 @@
 
 Read-only Windows endpoint health-check script and five Tier-1 IT Support / Service Desk SOP runbooks built for fast, repeatable ticket triage in ServiceNow or Jira Service Management.
 
-![Helpdesk Diagnostics Toolkit: read-only triage flags and five Tier-1 ITIL SOP runbooks](assets/helpdesk-toolkit-overview.svg)
+![Helpdesk Diagnostics Toolkit: read-only triage flags and five Tier-1 ITIL SOP runbooks](assets/helpdesk-toolkit-overview.jpg)
 
 > [!NOTE]
 > `diagnose-endpoint.ps1` is strictly **read-only** — it never modifies system settings, services, registry keys, or user files.
